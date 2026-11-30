@@ -95,3 +95,9 @@ The SQL version of the analysis is in `sql/queries.sql`.
 ## License
 
 MIT - see `LICENSE`.
+
+## Screenshots
+
+**power bi dashboard for blinkit  sales insights and (2)**
+
+![power bi dashboard for blinkit  sales insights and (2)](power_bi_dashboard_for_blinkit__sales_insights_and (2).jpg)
