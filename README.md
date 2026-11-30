@@ -30,3 +30,68 @@ Avg Rating    = AVERAGE(Blinkit[Rating])
 ## 4. Data-quality notes
 - Each outlet appears with several `Outlet Size` values (e.g. OUT010 is High, Medium and Small), so size looks assigned per row, not per outlet. Treat the size chart as indicative and flag this in your write-up.
 - Outlet Establishment Year 2011 has 1 outlet only, so its lower sales are expected.
+
+
+---
+
+## Business Problem
+
+The questions this analysis answers:
+
+- How do outlet, revenue and category performance compare?
+- Which items and categories drive the biggest gaps between outlets?
+- How does demand move across the day and the week?
+
+## Dataset
+
+Blinkit order records (order id, date, outlet, category, item, quantity, price and fulfilment status).
+
+| Column | Type |
+| --- | --- |
+| order_id | |
+| order_date | |
+| outlet | |
+| category | |
+| item | |
+| quantity | |
+| price | |
+| fulfilment_status | |
+
+The original dataset is not redistributable, so it is not committed here. Put your own copy in `data/`.
+
+## Method
+
+The work is done with Power BI, DAX, Power Query, Excel. The analysis script and the queries are in `src/` and `sql/`, and the documentation for each is in `docs/`.
+
+## Key Insights
+
+The analysis measures these KPIs:
+
+| KPI | Value |
+| --- | --- |
+| Revenue | |
+| Orders | |
+| Units | |
+| Average basket size | |
+
+The values are produced by the run and are not hard-coded in this repository.
+
+## How to Run
+
+```bash
+pip install -r requirements.txt
+# put the dataset in data/
+python src/analysis.py
+```
+
+The SQL version of the analysis is in `sql/queries.sql`.
+
+## Requirements
+
+- Python 3.9+
+- Power BI, DAX, Power Query, Excel
+- The package list is in `requirements.txt`.
+
+## License
+
+MIT - see `LICENSE`.
